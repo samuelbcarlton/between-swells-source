@@ -1,0 +1,217 @@
+{
+  "marine": [
+    {
+      "latitude": 32.625,
+      "longitude": -79.87499,
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "hourly_units": {
+        "time": "iso8601",
+        "wave_height": "m",
+        "swell_wave_height": "m",
+        "swell_wave_direction": "°",
+        "swell_wave_period": "s",
+        "secondary_swell_wave_height": "m",
+        "secondary_swell_wave_direction": "°",
+        "secondary_swell_wave_period": "s",
+        "wind_wave_height": "m",
+        "wind_wave_direction": "°",
+        "wind_wave_period": "s"
+      },
+      "hourly": {
+        "time": [
+          "2026-12-25T12:00",
+          "2026-12-25T13:00"
+        ],
+        "wave_height": [
+          1.26,
+          1.22
+        ],
+        "swell_wave_height": [
+          0.96,
+          0.92
+        ],
+        "swell_wave_direction": [
+          125,
+          124
+        ],
+        "swell_wave_period": [
+          7.8,
+          7.85
+        ],
+        "secondary_swell_wave_height": [
+          0.22,
+          0.22
+        ],
+        "secondary_swell_wave_direction": [
+          227,
+          230
+        ],
+        "secondary_swell_wave_period": [
+          3.95,
+          3.95
+        ],
+        "wind_wave_height": [
+          0.8,
+          0.76
+        ],
+        "wind_wave_direction": [
+          284,
+          287
+        ],
+        "wind_wave_period": [
+          3.05,
+          3
+        ]
+      }
+    },
+    {
+      "latitude": 32.625,
+      "longitude": -79.87499,
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "hourly_units": {
+        "time": "iso8601",
+        "wave_height": "m",
+        "swell_wave_height": "m",
+        "swell_wave_direction": "°",
+        "swell_wave_period": "s",
+        "secondary_swell_wave_height": "m",
+        "secondary_swell_wave_direction": "°",
+        "secondary_swell_wave_period": "s",
+        "wind_wave_height": "m",
+        "wind_wave_direction": "°",
+        "wind_wave_period": "s"
+      },
+      "hourly": {
+        "time": [
+          "2026-12-25T12:00",
+          "2026-12-25T13:00"
+        ],
+        "wave_height": [
+          1.26,
+          1.22
+        ],
+        "swell_wave_height": [
+          0.96,
+          0.92
+        ],
+        "swell_wave_direction": [
+          125,
+          124
+        ],
+        "swell_wave_period": [
+          7.8,
+          7.85
+        ],
+        "secondary_swell_wave_height": [
+          0.22,
+          0.22
+        ],
+        "secondary_swell_wave_direction": [
+          227,
+          230
+        ],
+        "secondary_swell_wave_period": [
+          3.95,
+          3.95
+        ],
+        "wind_wave_height": [
+          0.8,
+          0.76
+        ],
+        "wind_wave_direction": [
+          284,
+          287
+        ],
+        "wind_wave_period": [
+          3.05,
+          3
+        ]
+      },
+      "location_id": 1
+    }
+  ],
+  "grid": {
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -79.8754,
+            32.6574
+          ],
+          [
+            -79.8724,
+            32.6798
+          ],
+          [
+            -79.8991,
+            32.6823
+          ],
+          [
+            -79.9021,
+            32.6599
+          ],
+          [
+            -79.8754,
+            32.6574
+          ]
+        ]
+      ]
+    },
+    "properties": {
+      "gridId": "CHS",
+      "gridX": 89,
+      "gridY": 72,
+      "updateTime": "2026-12-24T18:30:17+00:00",
+      "windSpeed": {
+        "uom": "wmoUnit:km_h-1",
+        "values": [
+          {
+            "validTime": "2026-12-25T12:00:00+00:00/PT2H",
+            "value": 38.892
+          }
+        ]
+      },
+      "windDirection": {
+        "uom": "wmoUnit:degree_(angle)",
+        "values": [
+          {
+            "validTime": "2026-12-25T09:00:00+00:00/PT6H",
+            "value": 290
+          }
+        ]
+      }
+    }
+  },
+  "tide": {
+    "predictions": [
+      {
+        "t": "2026-12-25 00:42",
+        "v": "4.808",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-25 06:45",
+        "v": "-0.988",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-25 13:14",
+        "v": "6.116",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-25 19:37",
+        "v": "-0.553",
+        "type": "L"
+      }
+    ]
+  },
+  "error": {
+    "error": {
+      "message": "No Predictions data was found. Please make sure the Datum input is valid."
+    }
+  }
+}
